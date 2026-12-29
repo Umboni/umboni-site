@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Umboni · AI-assisted software testing for banks and fintechs</title>
+  <meta name="claude:search" content="The website of Umboni, an AI-assisted software testing service for banks and fintechs. Visitors watch an example test run, read how a pilot works, the safety rules and results, and book a pilot. Dark navy opening section with a live test ledger, then calm light sections with large type. A company landing page.">
+  <meta name="description" content="Umboni tests banking and fintech web systems with an AI agent and a human reviewer. Confirmed defects, a screenshot of every step, and a clear release recommendation.">
+  <meta property="og:title" content="Umboni: every test result comes with its evidence">
+  <meta property="og:description" content="AI-assisted software testing for banks and fintechs, reviewed by people. Based in Malawi.">
+  <meta property="og:image" content="https://umboni.net/assets/img/analyst-window.jpg">
+  <meta property="og:url" content="https://umboni.net/">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top" id="top">
+    <div class="wrap top-row">
+      <a class="mark" href="#top" aria-label="Umboni, home">
+        <svg viewBox="0 0 368 448" aria-hidden="true"><path d="M184 16 352 72v148c0 104-70 180-168 212C86 400 16 324 16 220V72Z" fill="currentColor"/><path d="M120 128v100a64 64 0 0 0 128 0V128" fill="none" stroke="var(--shield-u)" stroke-width="44" stroke-linecap="round"/></svg>
+        <span>Umboni</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#safety">Safety</a>
+        <a href="#results">Results</a>
+        <a href="#pilot">Pilot</a>
+      </nav>
+      <a class="btn btn-light" href="mailto:info@umboni.net?subject=Umboni%20pilot">Book a pilot</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ Hero: the live evidence run ============ -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Every test result comes with its evidence.</h1>
+          <p class="hero-lede">Umboni tests banking and fintech web systems with an AI agent and a human reviewer. You get confirmed defects, a screenshot of every step, and a clear call on whether to release.</p>
+          <div class="hero-actions">
+            <a class="btn btn-mint" href="mailto:info@umboni.net?subject=Umboni%20pilot">Book a pilot</a>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
+          </div>
+          <p class="hero-note">Umboni means <em>evidence</em> in Chichewa.</p>
+        </div>
+
+        <figure class="run" aria-label="An example run on a public demo bank: the agent passes three cases and finds two defects, which a reviewer confirms.">
+          <div class="run-bar">
+            <span class="run-title">Run on a public demo bank</span>
+            <span class="run-count" id="run-count">0 of 5</span>
+          </div>
+          <div class="run-progress"><i id="run-progress"></i></div>
+          <ol class="ledger" id="ledger">
+            <li data-status="Pass"><b>LOG-001</b><span class="v">Pass</span><span class="t">Sign in with a valid account<small>Accounts overview shown</small></span></li>
+            <li data-status="Fail"><b>TRF-003</b><span class="v">Fail</span><span class="t">Reject a transfer of an invalid amount<small>Internal error page shown instead of a message</small></span></li>
+            <li data-status="Pass"><b>ACC-002</b><span class="v">Pass</span><span class="t">Open an account's activity<small>Transactions listed with dates and amounts</small></span></li>
+            <li data-status="Fail"><b>REG-002</b><span class="v">Fail</span><span class="t">Refuse a username that already exists<small>Second account created with the same name</small></span></li>
+            <li data-status="Pass"><b>BIL-001</b><span class="v">Pass</span><span class="t">Pay a bill from a checking account<small>Payment confirmed and balance reduced</small></span></li>
+          </ol>
+          <div class="film" aria-hidden="true">
+            <div class="frame"><i></i><i></i><i class="s"></i></div>
+            <div class="frame"><i></i><i class="s"></i><i></i></div>
+            <div class="frame"><i class="s"></i><i></i><i></i></div>
+            <div class="frame bad"><i></i><i class="s"></i><i></i></div>
+            <span>Every step saved as a screenshot</span>
+          </div>
+          <div class="review" id="review">
+            <span>2 defect drafts</span>
+            <b>Confirmed by a reviewer</b>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ Figures ============ -->
+    <section class="figures-band" aria-label="Results so far">
+      <div class="wrap figures">
+        <div><b>96</b><span>test cases run across two systems</span></div>
+        <div><b>82</b><span>run by the agent, every one reviewed</span></div>
+        <div><b>9</b><span>confirmed defects, 4 of them high severity</span></div>
+        <div><b>1</b><span>developer fix caught failing its re-test</span></div>
+      </div>
+    </section>
+
+    <!-- ============ Why ============ -->
+    <section class="why wrap">
+      <h2 class="display">Testing by hand can't keep up with your releases. Scripted tests break when a screen changes.</h2>
+      <div class="why-cols">
+        <p>Banks and fintechs ship changes to staff portals, customer apps and payment systems every few weeks. Each release needs the same checks again: sign-in, permissions, forms, limits, reports.</p>
+        <p>Umboni's agent reads each screen the way a tester does, so it copes when a button moves or a label changes. A person then checks every result before it reaches you. You get the speed of automation without trusting a machine's word for it.</p>
+      </div>
+      <div class="compare">
+        <h3>Measured on the same bank portal</h3>
+        <div class="cmp">
+          <p class="cmp-task">Writing the full test suite</p>
+          <div class="cmp-row"><span>By hand</span><div class="cmp-track"><i class="cmp-manual" style="width:100%"></i></div><b>3 working days</b></div>
+          <div class="cmp-row"><span>With Umboni</span><div class="cmp-track"><i class="cmp-umboni" style="width:16.7%"></i></div><b>4 hours</b></div>
+        </div>
+        <div class="cmp">
+          <p class="cmp-task">Running every test case, with a screenshot of each step</p>
+          <div class="cmp-row"><span>With Umboni</span><div class="cmp-track"><i class="cmp-umboni" style="width:41.7%"></i></div><b>8 to 12 hours</b></div>
+        </div>
+        <p class="cmp-note">Bars share one scale: a working day is 8 hours. The run time includes waits imposed by a free AI plan's daily limits, which a paid plan removes.</p>
+      </div>
+    </section>
+
+    <!-- ============ How it works ============ -->
+    <section class="how" id="how">
+      <div class="wrap how-grid">
+        <div class="how-photo">
+          <img src="assets/img/analyst-window.jpg" alt="An analyst reviewing results on a tablet by an office window" loading="lazy" width="1800" height="1201">
+        </div>
+        <div>
+          <h2>How a pilot runs</h2>
+          <p class="lede">One system, about two weeks, one module at a time.</p>
+          <ol class="steps">
+            <li><h3>Walkthrough</h3><p>You give us a test environment and a test login. We walk through every page and record its fields, buttons and rules.</p></li>
+            <li><h3>Test cases</h3><p>We write the full test suite and share it with you first, so your team can add or remove cases before anything runs.</p></li>
+            <li><h3>Agent runs</h3><p>The agent opens your system in a real browser, follows each case and records the result, with a screenshot of every step.</p></li>
+            <li><h3>Human review</h3><p>A tester checks every failure and every doubtful pass against the screenshots, and runs by hand anything the agent shouldn't.</p></li>
+            <li><h3>Report and re-test</h3><p>You get the defects, the evidence and a release recommendation. When your developers fix a defect, we test it again.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Safety bento ============ -->
+    <section class="safety" id="safety">
+      <div class="wrap">
+        <h2>Built for systems that hold people's money</h2>
+        <p class="lede">The agent works under fixed rules in code, not good intentions.</p>
+        <div class="bento">
+          <article class="cell cell-wide">
+            <h3>Personal data never reaches the AI model</h3>
+            <p>Phone numbers, emails and account numbers are swapped for placeholders before anything leaves our machine. The real value goes back in only when the agent types it into your test system.</p>
+            <div class="mask" aria-hidden="true">
+              <div><span>On your screen</span><code>Customer phone: 265 99 123 4567</code></div>
+              <div><span>What the model sees</span><code>Customer phone: <mark>{{PHONE_1}}</mark></code></div>
+            </div>
+          </article>
+          <article class="cell">
+            <h3>Your addresses only</h3>
+            <p>The agent can open your test environment and the sign-in server you name. Every other address is blocked.</p>
+            <ul class="hosts" aria-hidden="true"><li class="ok">test.yourbank.com</li><li class="ok">sso.yourbank.com</li><li class="no">anything else</li></ul>
+          </article>
+          <article class="cell">
+            <h3>Nothing destructive</h3>
+            <p>Steps that delete, approve, reject, close or reset are left for a tester, and only with your agreement.</p>
+          </article>
+          <article class="cell">
+            <h3>Logins stay with us</h3>
+            <p>The agent types the test password itself. The AI model only ever sees a placeholder.</p>
+          </article>
+          <article class="cell">
+            <h3>No messages to customers</h3>
+            <p>Anything that would send an SMS, WhatsApp or email stays out of scope unless you give us numbers that are safe to use.</p>
+          </article>
+          <article class="cell cell-wide cell-dark">
+            <h3>A person signs off every defect</h3>
+            <p>The agent's failures are drafts. A tester confirms each one against its screenshots, so your developers only see real problems.</p>
+            <div class="decide" aria-hidden="true"><span class="yes">Confirm defect</span><span class="no">Not a defect</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Never band ============ -->
+    <section class="never" aria-labelledby="never-h">
+      <img src="assets/img/reviewer-silhouette.jpg" alt="" loading="lazy" width="1800" height="1202">
+      <div class="wrap never-copy">
+<div>
+        <h2 id="never-h">We test on test environments. Never on production.</h2>
+        <p>At the end of a pilot you receive everything we made, and we delete our copy on request.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Results ============ -->
+    <section class="results" id="results">
+      <div class="wrap">
+        <h2>Results so far</h2>
+        <p class="lede">Two systems tested end to end. The bank asked not to be named.</p>
+        <div class="cases">
+          <article class="case">
+            <header><h3>A retail bank's customer-service portal</h3><span>Malawi, 8 to 12 hours of testing</span></header>
+            <dl>
+              <div><dt>Test cases</dt><dd>89 in 11 modules</dd></div>
+              <div><dt>Run by the agent</dt><dd>64 of 74 executed</dd></div>
+              <div><dt>Defects confirmed</dt><dd>4: one high, three low</dd></div>
+            </dl>
+            <p>The agent found an error page that exposes the system's internals, buttons screen readers cannot announce, and two broken navigation buttons. When the high-severity defect was reported fixed, the agent's re-test showed the fix hadn't fully worked.</p>
+          </article>
+          <article class="case">
+            <header><h3>A public demo banking site</h3><span>Open to anyone</span></header>
+            <dl>
+              <div><dt>Test cases</dt><dd>22</dd></div>
+              <div><dt>Run by the agent</dt><dd>18 of 22</dd></div>
+              <div><dt>Defects confirmed</dt><dd>5: three high, two medium</dd></div>
+            </dl>
+            <p>Among them: an admin page open without a login, duplicate usernames accepted, and an internal error on an invalid transfer amount. The full case studies are available on request.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ What you get ============ -->
+    <section class="deliver">
+      <div class="wrap deliver-grid">
+        <div>
+          <h2>What lands on your desk</h2>
+          <table>
+            <tbody>
+              <tr><th scope="row">Test suite</th><td>Every case with steps, data, expected and actual results, in Excel</td></tr>
+              <tr><th scope="row">Defect log</th><td>Each confirmed defect with severity, steps to reproduce and screenshots</td></tr>
+              <tr><th scope="row">Test summary report</th><td>Results by module, every defect, and what wasn't tested and why</td></tr>
+              <tr><th scope="row">Executive summary</th><td>One page: the release recommendation and the numbers behind it</td></tr>
+              <tr><th scope="row">Evidence</th><td>A screenshot of every step the agent took, for every case</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <img class="deliver-photo" src="assets/img/report-tablet.jpg" alt="A manager reading a report on a tablet" loading="lazy" width="1200" height="1800">
+      </div>
+    </section>
+
+    <!-- ============ Pilot ============ -->
+    <section class="pilot" id="pilot">
+      <div class="wrap pilot-grid">
+        <img class="pilot-photo" src="assets/img/tester-portrait.jpg" alt="A tester holding a laptop" loading="lazy" width="1200" height="1800">
+        <div class="pilot-card">
+          <h2>Start with a fixed-price pilot</h2>
+          <p class="quote">One fixed price for the whole pilot, agreed on a short call before any work starts.</p>
+          <ul>
+            <li>One web system, up to about 100 test cases</li>
+            <li>About two weeks from access to final report</li>
+            <li>Re-tests of the defects we find, at no extra charge</li>
+            <li>All deliverables yours to keep</li>
+          </ul>
+          <p class="need">We need a test environment, a test login, and someone who can answer questions about the system.</p>
+          <div class="pilot-actions">
+            <a class="btn btn-ink" href="mailto:info@umboni.net?subject=Umboni%20pilot">Book a pilot</a>
+            <a class="btn btn-line" href="tel:+265994390432">Call +265 99 439 0432</a>
+          </div>
+          <p class="contact-line">Or write to <a href="mailto:info@umboni.net">info@umboni.net</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <div>
+        <a class="mark" href="#top" aria-label="Umboni, back to top">
+          <svg viewBox="0 0 368 448" aria-hidden="true"><path d="M184 16 352 72v148c0 104-70 180-168 212C86 400 16 324 16 220V72Z" fill="currentColor"/><path d="M120 128v100a64 64 0 0 0 128 0V128" fill="none" stroke="var(--shield-u)" stroke-width="44" stroke-linecap="round"/></svg>
+          <span>Umboni</span>
+        </a>
+        <p>AI-assisted software testing, reviewed by people. Based in Malawi, working across Africa.</p>
+      </div>
+      <div class="foot-contact">
+        <a href="mailto:info@umboni.net">info@umboni.net</a>
+        <a href="tel:+265994390432">+265 99 439 0432</a>
+        <span>umboni.net</span>
+      </div>
+    </div>
+    <div class="wrap foot-small">© <span id="year">2026</span> Umboni. Photos from Pexels.</div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
